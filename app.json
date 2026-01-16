@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Islamic Prayer Guide",
+    "slug": "islamic-prayer-guide",
+    "version": "22.22.22",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#00A86B"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.islamicguide.prayer",
+      "buildNumber": "22.22.22"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#00A86B"
+      },
+      "package": "com.islamicguide.prayer",
+      "versionCode": 222222,
+      "permissions": [
+        "INTERNET"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id-here"
+      }
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
